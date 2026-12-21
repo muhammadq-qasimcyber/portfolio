@@ -24,7 +24,7 @@ export function Footer() {
               <span className="font-display font-semibold text-ink">{siteConfig.name}</span>
             </div>
             <p className="mt-3 text-sm text-ink-faint leading-relaxed max-w-xs">
-              Final-year CS student building full-stack and AI-powered applications.
+              Building secure full-stack products and practical AI systems.
             </p>
           </div>
 

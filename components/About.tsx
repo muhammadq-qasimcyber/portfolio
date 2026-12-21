@@ -32,11 +32,10 @@ export function About() {
                   {siteConfig.objective}
                 </p>
                 <p className="text-ink-muted leading-relaxed">
-                  I&apos;m a final-year Computer Science Honors student at Bahria
-                  University (expected graduation July 2027). My internships at
-                  National CERT Pakistan, the Center of Excellence in Artificial
-                  Intelligence, and ZTBL span AI-driven full-stack development,
-                  AI research, and information security.
+                  My experience spans full-stack product development, applied AI
+                  research, and information security, including work with National
+                  CERT Pakistan, the Center of Excellence in Artificial Intelligence,
+                  and ZTBL.
                 </p>
               </div>
             </ScrollReveal>

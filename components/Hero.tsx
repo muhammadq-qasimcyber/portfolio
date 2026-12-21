@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { ArrowDown, FileDown, Linkedin, Github } from "lucide-react";
 import { siteConfig } from "@/data/contact";
 
@@ -52,17 +53,16 @@ export function Hero() {
             className="relative mb-8"
           >
             <div className="h-36 w-36 sm:h-40 sm:w-40 rounded-full overflow-hidden border-2 border-base-border shadow-xl shadow-black/20">
-              <img
+              <Image
                 src="/profile.jpg"
                 alt="Muhammad Qasim Azhar"
+                width={160}
+                height={160}
+                priority
+                sizes="(max-width: 640px) 144px, 160px"
                 className="h-full w-full object-cover object-top"
               />
             </div>
-            {/* Availability indicator */}
-            <span className="absolute bottom-2 right-2 flex h-4 w-4">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-60" />
-              <span className="relative inline-flex h-4 w-4 rounded-full bg-green-400 border-2 border-base" />
-            </span>
           </motion.div>
 
           {/* Name */}
@@ -86,11 +86,9 @@ export function Hero() {
             variants={itemVariants}
             className="mt-5 max-w-2xl text-ink-muted leading-relaxed"
           >
-            Final-year Computer Science Honors student at Bahria University
-            Islamabad (expected graduation July 2027) building full-stack web
-            applications, REST APIs, and AI-powered features. Internships at
-            National CERT Pakistan and the Center of Excellence in Artificial
-            Intelligence.
+            AI &amp; Software Developer focused on secure full-stack products and
+            practical AI systems. I build reliable applications, APIs, and
+            intelligent tools from prototype through production.
           </motion.p>
 
           {/* CTA buttons */}

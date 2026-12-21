@@ -106,17 +106,14 @@ export function Contact() {
         <ScrollReveal>
           <SectionHeading
             title="Get In Touch"
-            description="Have a project in mind or want to collaborate? I'd love to hear from you."
+            description="For professional inquiries, send a message using the form or email me directly."
           />
         </ScrollReveal>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <ScrollReveal delay={0.05}>
-            <div className="space-y-6">
-              <p className="text-ink-muted leading-relaxed">
-                I&apos;m currently open to internship opportunities, freelance projects, and
-                interesting collaborations. Feel free to reach out!
-              </p>
+            <div className="space-y-5">
+              <h3 className="font-display font-semibold text-ink">Contact details</h3>
               <ul className="space-y-4">
                 <li>
                   <a
@@ -175,11 +172,14 @@ export function Contact() {
                     name="name"
                     type="text"
                     required
+                    autoComplete="name"
+                    aria-invalid={Boolean(errors.name)}
+                    aria-describedby={errors.name ? "name-error" : undefined}
                     className={"w-full rounded-lg border bg-base-surface px-4 py-2.5 text-ink focus-ring placeholder:text-ink-faint transition-colors " + (errors.name ? "border-red-400" : "border-base-border focus:border-accent-teal/60")}
                     placeholder="Your name"
                     onChange={() => errors.name && setErrors((e) => ({ ...e, name: undefined }))}
                   />
-                  {errors.name && <p className="mt-1 text-xs text-red-400">{errors.name}</p>}
+                  {errors.name && <p id="name-error" role="alert" className="mt-1 text-xs text-red-400">{errors.name}</p>}
                 </div>
                 <div>
                   <label htmlFor="email" className="block text-sm text-ink-muted mb-1.5">
@@ -190,11 +190,14 @@ export function Contact() {
                     name="email"
                     type="email"
                     required
+                    autoComplete="email"
+                    aria-invalid={Boolean(errors.email)}
+                    aria-describedby={errors.email ? "email-error" : undefined}
                     className={"w-full rounded-lg border bg-base-surface px-4 py-2.5 text-ink focus-ring placeholder:text-ink-faint transition-colors " + (errors.email ? "border-red-400" : "border-base-border focus:border-accent-teal/60")}
                     placeholder="you@example.com"
                     onChange={() => errors.email && setErrors((e) => ({ ...e, email: undefined }))}
                   />
-                  {errors.email && <p className="mt-1 text-xs text-red-400">{errors.email}</p>}
+                  {errors.email && <p id="email-error" role="alert" className="mt-1 text-xs text-red-400">{errors.email}</p>}
                 </div>
               </div>
               <div>
@@ -206,11 +209,13 @@ export function Contact() {
                   name="subject"
                   type="text"
                   required
+                  aria-invalid={Boolean(errors.subject)}
+                  aria-describedby={errors.subject ? "subject-error" : undefined}
                   className={"w-full rounded-lg border bg-base-surface px-4 py-2.5 text-ink focus-ring placeholder:text-ink-faint transition-colors " + (errors.subject ? "border-red-400" : "border-base-border focus:border-accent-teal/60")}
-                  placeholder="Project collaboration, internship inquiry..."
+                  placeholder="What would you like to discuss?"
                   onChange={() => errors.subject && setErrors((e) => ({ ...e, subject: undefined }))}
                 />
-                {errors.subject && <p className="mt-1 text-xs text-red-400">{errors.subject}</p>}
+                {errors.subject && <p id="subject-error" role="alert" className="mt-1 text-xs text-red-400">{errors.subject}</p>}
               </div>
               <div>
                 <label htmlFor="message" className="block text-sm text-ink-muted mb-1.5">
@@ -221,15 +226,18 @@ export function Contact() {
                   name="message"
                   rows={5}
                   required
+                  aria-invalid={Boolean(errors.message)}
+                  aria-describedby={errors.message ? "message-error" : undefined}
                   className={"w-full rounded-lg border bg-base-surface px-4 py-2.5 text-ink focus-ring placeholder:text-ink-faint resize-none transition-colors " + (errors.message ? "border-red-400" : "border-base-border focus:border-accent-teal/60")}
                   placeholder="Tell me about your project or how we can work together..."
                   onChange={() => errors.message && setErrors((e) => ({ ...e, message: undefined }))}
                 />
-                {errors.message && <p className="mt-1 text-xs text-red-400">{errors.message}</p>}
+                {errors.message && <p id="message-error" role="alert" className="mt-1 text-xs text-red-400">{errors.message}</p>}
               </div>
               <button
                 type="submit"
                 disabled={status === "sending"}
+                aria-busy={status === "sending"}
                 className="inline-flex items-center gap-2 rounded-lg bg-accent-teal px-6 py-3 text-sm font-semibold text-base hover:bg-accent-teal/90 transition-all focus-ring disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {status === "sending" ? (

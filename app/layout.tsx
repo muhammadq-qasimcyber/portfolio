@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 
 const inter = Inter({
@@ -26,13 +27,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Muhammad Qasim Azhar | AI & Software Developer",
   description:
-    "Portfolio of Muhammad Qasim Azhar, a final-year Computer Science student at Bahria University building full-stack web applications, REST APIs, and AI-powered features with React, Node.js, Python (FastAPI), RAG, and LLM APIs.",
+    "Portfolio of Muhammad Qasim Azhar, an AI & Software Developer focused on secure full-stack applications, REST APIs, and practical AI systems with React, Node.js, and Python.",
   keywords: [
     "Muhammad Qasim Azhar",
     "AI Developer",
     "Software Developer",
     "Cybersecurity",
-    "Computer Science Student",
+    "Software Engineering",
     "Full-Stack Developer",
     "RAG",
     "LLM Applications",
@@ -44,7 +45,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Muhammad Qasim Azhar | AI & Software Developer",
     description:
-      "Final-year Computer Science student building full-stack web applications, RAG and LLM-powered features, and secure systems.",
+      "AI & Software Developer building secure full-stack applications, practical AI products, and reliable software.",
     url: siteUrl,
     siteName: "Muhammad Qasim Azhar",
     type: "website",
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Muhammad Qasim Azhar | AI & Software Developer",
     description:
-      "Final-year Computer Science student building full-stack web applications, RAG and LLM-powered features, and secure systems.",
+      "AI & Software Developer building secure full-stack applications, practical AI products, and reliable software.",
   },
   icons: {
     icon: "/favicon.svg",
@@ -75,6 +76,7 @@ export default function RootLayout({
           Skip to content
         </a>
         {children}
+        <Analytics />
       </body>
     </html>
   );

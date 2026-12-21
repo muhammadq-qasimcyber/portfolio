@@ -10,7 +10,7 @@ export function Experience() {
         <ScrollReveal>
           <SectionHeading
             title="Experience"
-            description="Professional internships where I've applied my skills to real-world challenges."
+            description="Selected internships across AI product development, applied research, and information security."
           />
         </ScrollReveal>
 
@@ -54,7 +54,7 @@ export function Experience() {
                           Current
                         </span>
                       )}
-                      <span className="font-mono text-sm text-accent-teal">
+                      <span className="inline-flex shrink-0 items-center rounded-full border border-accent-teal/20 bg-accent-teal/5 px-2.5 py-1 font-mono text-xs text-accent-teal">
                         {item.period}
                       </span>
                     </div>
