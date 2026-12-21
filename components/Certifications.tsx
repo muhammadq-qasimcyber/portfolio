@@ -44,6 +44,11 @@ export function Certifications() {
                         <CheckCircle2 size={12} />
                         {cert.issuer}
                       </span>
+                      {cert.credentialId && (
+                        <p className="mt-2 text-xs text-ink-faint">
+                          Certificate ID: <span className="font-mono text-ink-muted">{cert.credentialId}</span>
+                        </p>
+                      )}
                     </div>
                   </div>
                 </Card>
