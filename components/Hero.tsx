@@ -66,13 +66,21 @@ export function Hero() {
 
           <motion.p
             variants={itemVariants}
-            className="mb-6 flex max-w-3xl items-center justify-center gap-2 text-sm leading-relaxed text-accent-teal"
+            className="mb-7 flex w-full max-w-2xl items-start gap-3 rounded-lg border border-accent-teal/20 bg-base-surface/60 px-4 py-3 text-left sm:items-center"
           >
-            <Award size={16} aria-hidden="true" className="shrink-0" />
-            <span>
-              Selected among the top 1% of ~50,000 applicants for the National
-              CERT Summer Internship Program 2026, working with Pakistan&apos;s
-              national cybersecurity response team.
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-accent-teal/10 text-accent-teal">
+              <Award size={17} aria-hidden="true" />
+            </span>
+            <span className="min-w-0 text-sm leading-relaxed text-ink-muted">
+              <span className="font-semibold text-accent-teal">
+                National CERT Summer Internship Program 2026
+              </span>
+              <span className="block">
+                Selected among the top 1% of approximately 50,000 applicants.
+              </span>
+              <span className="mt-1 block text-xs text-ink-faint">
+                AI &amp; Software Development · Pakistan&apos;s national cybersecurity response team
+              </span>
             </span>
           </motion.p>
 
