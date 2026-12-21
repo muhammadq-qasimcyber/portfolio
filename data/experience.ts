@@ -11,7 +11,7 @@ export const experience: ExperienceItem[] = [
   {
     company: "National CERT Pakistan",
     role: "AI and Software Developer Intern",
-    period: "07/2026 – 08/2026",
+    period: "07/2026 – Present",
     location: "Pakistan · TDC Directorate",
     summary:
       "Selected among the top 1% of ~50,000 applicants. Contributed to AI & Software Development within the TDC Directorate of Pakistan's national cybersecurity response team.",
