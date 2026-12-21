@@ -76,10 +76,10 @@ export function Hero() {
                 National CERT Summer Internship Program 2026
               </span>
               <span className="block">
-                Selected among the top 1% of approximately 50,000 applicants.
+                Selected among the top 1% of ~50,000 applicants for AI &amp; Software Development.
               </span>
               <span className="mt-1 block text-xs text-ink-faint">
-                AI &amp; Software Development · Pakistan&apos;s national cybersecurity response team
+                Focused on secure full-stack solutions for Pakistan&apos;s national cybersecurity response team.
               </span>
             </span>
           </motion.p>
