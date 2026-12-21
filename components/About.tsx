@@ -62,7 +62,7 @@ export function About() {
               </div>
             </ScrollReveal>
 
-            {/* Currently Working On */}
+            {/* Final Year Project */}
             <ScrollReveal delay={0.15}>
               <div className="rounded-xl border border-accent-teal/20 bg-accent-teal/5 p-5">
                 <div className="flex items-center gap-2 mb-2">
@@ -70,12 +70,13 @@ export function About() {
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-teal opacity-75" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-accent-teal" />
                   </span>
-                  <h3 className="font-display font-semibold text-accent-teal text-sm">Currently Working On</h3>
+                  <h3 className="font-display font-semibold text-accent-teal text-sm">Final Year Project</h3>
                 </div>
                 <p className="text-sm text-ink-muted leading-relaxed">
-                  My final-year project, the PKCERT Office Automation System with a
-                  permission-filtered RAG chatbot and a notice classifier, supervised by
-                  Dr. Saad Bashir Alvi.
+                  The PKCERT Office Automation System with a permission-filtered RAG
+                  chatbot and a notice classifier. Supervised by Dr. Saad Bashir Alvi,
+                  with industrial co-supervision from Assistant Director Irfan Mustafa
+                  (PKCERT).
                 </p>
               </div>
             </ScrollReveal>
