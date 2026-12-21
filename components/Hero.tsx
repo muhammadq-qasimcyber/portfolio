@@ -2,13 +2,12 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ArrowDown, FileDown, Linkedin, Github } from "lucide-react";
+import { Award, ArrowDown, FileDown, Linkedin, Github } from "lucide-react";
 import { siteConfig } from "@/data/contact";
 
 const highlights = [
   { label: "Internships", value: "3" },
-  { label: "Projects", value: "4" },
-  { label: "Certifications", value: "4" },
+  { label: "Certifications", value: "5" },
 ];
 
 export function Hero() {
@@ -50,7 +49,7 @@ export function Hero() {
           {/* Profile photo — professional circular headshot */}
           <motion.div
             variants={itemVariants}
-            className="relative mb-8"
+            className="relative mb-5"
           >
             <div className="h-36 w-36 sm:h-40 sm:w-40 rounded-full overflow-hidden border-2 border-base-border shadow-xl shadow-black/20">
               <Image
@@ -64,6 +63,18 @@ export function Hero() {
               />
             </div>
           </motion.div>
+
+          <motion.p
+            variants={itemVariants}
+            className="mb-6 flex max-w-3xl items-center justify-center gap-2 text-sm leading-relaxed text-accent-teal"
+          >
+            <Award size={16} aria-hidden="true" className="shrink-0" />
+            <span>
+              Selected among the top 1% of ~50,000 applicants for the National
+              CERT Summer Internship Program 2026, working with Pakistan&apos;s
+              national cybersecurity response team.
+            </span>
+          </motion.p>
 
           {/* Name */}
           <motion.h1

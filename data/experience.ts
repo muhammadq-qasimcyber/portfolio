@@ -14,7 +14,7 @@ export const experience: ExperienceItem[] = [
     period: "07/2026 – 08/2026",
     location: "Pakistan · TDC Directorate",
     summary:
-      "Selected in the top 1% of 50,000+ applicants and completed an eight-week AI & Software Development internship at PKCERT's TDC Directorate from July 1 to August 28, 2026. Certificate ID: PKC-26-001069.",
+      "Selected among the top 1% of ~50,000 applicants. Contributed to AI & Software Development within the TDC Directorate of Pakistan's national cybersecurity response team.",
     responsibilities: [
       "Built the National CERT AI-Powered Query and Incident Management System end-to-end with a React/Vite front end, Node.js/Express and Python/FastAPI REST API back ends, MySQL database schema, and OpenAI RAG integration.",
       "Implemented JWT authentication and role-based access control (RBAC) across front-end routes and back-end endpoints to restrict features and records by user role.",
