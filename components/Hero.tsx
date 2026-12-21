@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Award, ArrowDown, FileDown, Linkedin, Github } from "lucide-react";
+import { ArrowDown, FileDown, Linkedin, Github } from "lucide-react";
 import { siteConfig } from "@/data/contact";
 
 const highlights = [
@@ -49,7 +49,7 @@ export function Hero() {
           {/* Profile photo — professional circular headshot */}
           <motion.div
             variants={itemVariants}
-            className="relative mb-5"
+            className="relative mb-8"
           >
             <div className="h-36 w-36 sm:h-40 sm:w-40 rounded-full overflow-hidden border-2 border-base-border shadow-xl shadow-black/20">
               <Image
@@ -63,26 +63,6 @@ export function Hero() {
               />
             </div>
           </motion.div>
-
-          <motion.p
-            variants={itemVariants}
-            className="mb-7 flex w-full max-w-2xl items-start gap-3 rounded-lg border border-accent-teal/20 bg-base-surface/60 px-4 py-3 text-left sm:items-center"
-          >
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-accent-teal/10 text-accent-teal">
-              <Award size={17} aria-hidden="true" />
-            </span>
-            <span className="min-w-0 text-sm leading-relaxed text-ink-muted">
-              <span className="font-semibold text-accent-teal">
-                National CERT Summer Internship Program 2026
-              </span>
-              <span className="block">
-                Selected among the top 1% of ~50,000 applicants for AI &amp; Software Development.
-              </span>
-              <span className="mt-1 block text-xs text-ink-faint">
-                Focused on secure full-stack solutions for Pakistan&apos;s national cybersecurity response team.
-              </span>
-            </span>
-          </motion.p>
 
           {/* Name */}
           <motion.h1
@@ -103,11 +83,15 @@ export function Hero() {
           {/* Description */}
           <motion.p
             variants={itemVariants}
-            className="mt-5 max-w-2xl text-ink-muted leading-relaxed"
+            className="mt-5 max-w-3xl text-ink-muted leading-relaxed"
           >
             AI &amp; Software Developer focused on secure full-stack products and
-            practical AI systems. I build reliable applications, APIs, and
-            intelligent tools from prototype through production.
+            practical AI systems. <strong className="font-semibold text-ink">
+              Selected among the top 1% of ~50,000 applicants for the National
+              CERT Summer Internship Program 2026
+            </strong>, contributing to software development for Pakistan&apos;s
+            national cybersecurity response team. I build reliable applications,
+            APIs, and intelligent tools from prototype through production.
           </motion.p>
 
           {/* CTA buttons */}
