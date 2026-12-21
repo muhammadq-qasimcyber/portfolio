@@ -60,6 +60,10 @@ export function Experience() {
                     </div>
                   </div>
 
+                  {item.summary && (
+                    <p className="mt-4 text-sm text-ink-muted leading-relaxed">{item.summary}</p>
+                  )}
+
                   <ul className="mt-4 space-y-2">
                     {item.responsibilities.map((r) => (
                       <li key={r} className="flex gap-2.5 text-sm text-ink-muted leading-relaxed">

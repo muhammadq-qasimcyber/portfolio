@@ -2,15 +2,15 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { education } from "@/data/education";
 import { siteConfig } from "@/data/contact";
-import { GraduationCap, Zap, Code2, Shield, Smartphone, Database, Globe } from "lucide-react";
+import { GraduationCap, Zap, Code2, Shield, Smartphone, Brain, Globe } from "lucide-react";
 
 const focusAreas = [
   { label: "Artificial Intelligence", icon: Zap },
-  { label: "Software Development", icon: Code2 },
-  { label: "Cybersecurity", icon: Shield },
-  { label: "Database Development", icon: Database },
+  { label: "Full-Stack Development", icon: Code2 },
+  { label: "RAG & LLM Applications", icon: Brain },
+  { label: "REST API Design", icon: Globe },
+  { label: "Authentication & RBAC", icon: Shield },
   { label: "Mobile App Development", icon: Smartphone },
-  { label: "API Integration", icon: Globe },
 ];
 
 export function About() {
@@ -32,11 +32,11 @@ export function About() {
                   {siteConfig.objective}
                 </p>
                 <p className="text-ink-muted leading-relaxed">
-                  I&apos;m currently working across AI-powered application development,
-                  secure systems, and mobile development through hands-on internships,
-                  while completing my Bachelor&apos;s degree in Computer Science. My
-                  project work spans web applications, systems-level programming, and
-                  mobile apps built with Flutter.
+                  I&apos;m a final-year Computer Science Honors student at Bahria
+                  University (expected graduation July 2027). My internships at
+                  National CERT Pakistan, the Center of Excellence in Artificial
+                  Intelligence, and ZTBL span AI-driven full-stack development,
+                  AI research, and information security.
                 </p>
               </div>
             </ScrollReveal>
@@ -73,8 +73,9 @@ export function About() {
                   <h3 className="font-display font-semibold text-accent-teal text-sm">Currently Working On</h3>
                 </div>
                 <p className="text-sm text-ink-muted leading-relaxed">
-                  AI & Software Development at Pakistan Cyber Emergency Response Team and
-                  building a Flutter-based autism support app at the Center of Excellence in AI.
+                  My final-year project, the PKCERT Office Automation System with a
+                  permission-filtered RAG chatbot and a notice classifier, supervised by
+                  Dr. Saad Bashir Alvi.
                 </p>
               </div>
             </ScrollReveal>
@@ -96,9 +97,11 @@ export function About() {
                     />
                     <p className="text-ink font-medium">{item.credential}</p>
                     <p className="text-sm text-ink-muted mt-1">{item.institution}</p>
-                    <span className="inline-flex mt-2 rounded-full bg-accent-teal/10 border border-accent-teal/30 px-2.5 py-0.5 text-xs font-medium text-accent-teal">
-                      Grade: {item.grade}
-                    </span>
+                    {item.period && (
+                      <span className="inline-flex mt-2 rounded-full bg-accent-teal/10 border border-accent-teal/30 px-2.5 py-0.5 text-xs font-medium text-accent-teal">
+                        {item.period}
+                      </span>
+                    )}
                   </li>
                 ))}
               </ul>

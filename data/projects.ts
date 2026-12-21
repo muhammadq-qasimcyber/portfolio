@@ -9,47 +9,42 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "Software Development Team",
+    name: "PKCERT Office Automation System with RAG Chatbot and Notice Classifier",
     description:
-      "A collaborative development project built with a full Django-based web stack, covering the application's backend logic and front-end interface.",
-    category: "Software Development",
-    technologies: ["Django (Python)", "HTML", "CSS", "JavaScript", "SQLite"],
-  },
-  {
-    name: "Flight Reservation System",
-    description:
-      "A console-based flight booking application built to practice object-oriented design principles and structured program architecture in C++.",
-    category: "Systems / Architecture",
-    technologies: ["C++", "Object-Oriented Programming", "Console Application Development"],
+      "Final-year project (10/2026 – Present), supervised by Dr. Saad Bashir Alvi. Co-designing, in a two-member team with industrial co-supervisor Assistant Director Irfan Mustafa (PKCERT), a full-stack internal web platform managing notices, approvals, meetings, tasks, and delegation through auditable workflows with role- and authority-based access control. Building a permission-filtered RAG chatbot that enforces access control inside vector retrieval so restricted passages never reach the language model, returning source-cited answers. Developing an automated notice classifier comparing a TF-IDF baseline against a fine-tuned BERT model with human-in-the-loop confirmation and adversarial OWASP LLM access-control evaluation.",
+    category: "AI & Full-Stack",
+    technologies: [
+      "React",
+      "Node.js",
+      "MySQL",
+      "Python",
+      "scikit-learn",
+      "PyTorch/TensorFlow",
+      "Hugging Face Transformers",
+      "FAISS/Chroma",
+      "JWT",
+      "RBAC",
+    ],
   },
   {
     name: "Nerve Banking System",
     description:
-      "A web-based banking application handling core banking workflows with a PHP and MySQL backend served through XAMPP.",
+      "Full-stack web banking application supporting user registration, secure session authentication, account balance tracking, and fund transfer CRUD operations backed by a normalized MySQL schema.",
     category: "Database",
     technologies: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL", "XAMPP"],
   },
   {
-    name: "Stack-Based Multi-Pass Frequency Analyzer",
-    description:
-      "A low-level analyzer built on a CPU simulator, using stack-based data structures and assembly language to explore computer architecture concepts.",
-    category: "Systems / Architecture",
-    technologies: ["CPU SIM", "Assembly Language", "Stack Data Structure", "Computer Architecture"],
-  },
-  {
     name: "Smart Code Learning App",
     description:
-      "A Flutter mobile app paired with a Python/Flask backend, using a Naive Bayes model and Firebase/Firestore for data, aimed at helping users learn to code.",
+      "Cross-platform mobile coding education app with a Python Flask REST backend serving a Naive Bayes recommendation model, with user progress synchronized across SQLite and Firebase/Firestore.",
     category: "Mobile Development",
-    technologies: [
-      "Flutter",
-      "Dart",
-      "Python",
-      "Flask",
-      "Naive Bayes",
-      "Python ML Scripts",
-      "SQLite",
-      "Firebase/Firestore",
-    ],
+    technologies: ["Flutter", "Dart", "Python", "Flask", "Naive Bayes", "SQLite", "Firebase/Firestore"],
+  },
+  {
+    name: "Stack-Based Multi-Pass Frequency Analyzer",
+    description:
+      "Low-level multi-pass frequency analyzer implemented in Assembly Language using custom stack data structures and memory addressing in CPU SIM.",
+    category: "Systems / Architecture",
+    technologies: ["CPU SIM", "Assembly Language", "Stack Data Structure", "Computer Architecture"],
   },
 ];

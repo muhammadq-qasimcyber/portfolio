@@ -6,8 +6,8 @@ import { siteConfig } from "@/data/contact";
 
 const highlights = [
   { label: "Internships", value: "3" },
-  { label: "Projects", value: "20+" },
-  { label: "Certifications", value: "7" },
+  { label: "Projects", value: "4" },
+  { label: "Certifications", value: "4" },
 ];
 
 export function Hero() {
@@ -86,11 +86,11 @@ export function Hero() {
             variants={itemVariants}
             className="mt-5 max-w-2xl text-ink-muted leading-relaxed"
           >
-            Computer Science student at Bahria University Islamabad with hands-on
-            experience in AI-powered applications, cybersecurity, and mobile
-            development. Currently contributing to national-level projects at
-            Pakistan Cyber Emergency Response Team and the Center of Excellence
-            in Artificial Intelligence.
+            Final-year Computer Science Honors student at Bahria University
+            Islamabad (expected graduation July 2027) building full-stack web
+            applications, REST APIs, and AI-powered features. Internships at
+            National CERT Pakistan and the Center of Excellence in Artificial
+            Intelligence.
           </motion.p>
 
           {/* CTA buttons */}

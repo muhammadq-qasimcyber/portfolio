@@ -4,11 +4,11 @@ export interface Certification {
 }
 
 export const certifications: Certification[] = [
-  { name: "Python", issuer: "HackerRank" },
-  { name: "Cloud Computing Basics", issuer: "10Pearls University" },
-  { name: "Code Forker", issuer: "Kaggle" },
+  {
+    name: "Certificate of Appreciation: N-CSOC Inauguration Ceremony (14 Aug 2026)",
+    issuer: "National CERT Pakistan",
+  },
   { name: "AWS Cloud Technical Essentials", issuer: "Amazon Web Services (AWS)" },
-  { name: "Python Coder", issuer: "Kaggle" },
   { name: "IT Security: Defense Against The Digital Dark Arts", issuer: "Google" },
-  { name: "Compiler Design Principles", issuer: "Mind Luster" },
+  { name: "Cloud Computing Basics", issuer: "10Pearls University" },
 ];

@@ -26,13 +26,16 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Muhammad Qasim Azhar | AI & Software Developer",
   description:
-    "Portfolio of Muhammad Qasim Azhar, a Computer Science student and aspiring AI & Software Developer with experience in AI-powered applications, software development, cybersecurity, and mobile development.",
+    "Portfolio of Muhammad Qasim Azhar, a final-year Computer Science student at Bahria University building full-stack web applications, REST APIs, and AI-powered features with React, Node.js, Python (FastAPI), RAG, and LLM APIs.",
   keywords: [
     "Muhammad Qasim Azhar",
     "AI Developer",
     "Software Developer",
     "Cybersecurity",
     "Computer Science Student",
+    "Full-Stack Developer",
+    "RAG",
+    "LLM Applications",
     "Machine Learning",
     "Flutter Developer",
     "Pakistan",
@@ -41,7 +44,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Muhammad Qasim Azhar | AI & Software Developer",
     description:
-      "Computer Science student and aspiring AI & Software Developer building AI-powered applications, secure systems, and mobile experiences.",
+      "Final-year Computer Science student building full-stack web applications, RAG and LLM-powered features, and secure systems.",
     url: siteUrl,
     siteName: "Muhammad Qasim Azhar",
     type: "website",
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Muhammad Qasim Azhar | AI & Software Developer",
     description:
-      "Computer Science student and aspiring AI & Software Developer building AI-powered applications, secure systems, and mobile experiences.",
+      "Final-year Computer Science student building full-stack web applications, RAG and LLM-powered features, and secure systems.",
   },
   icons: {
     icon: "/favicon.svg",
